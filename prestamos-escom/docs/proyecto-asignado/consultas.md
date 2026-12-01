@@ -89,8 +89,3 @@ Las consultas se ejecutan en el **SQL integrado** de la aplicación (SQLite en e
 - Resultado: 2020: 152 · 2021: 124 · 2022: 98 · 2023: 81 · 2024: 106 · 2025: 116 (magnitud media entre 5.40 y 5.45).
 - Advertencia: son registros archivados, no tasas de ocurrencia.
 
-## Cubre los requisitos
-
-Selección: consultas 1 y 3. Proyección: consulta 1. Reunión: consulta 2. Agrupación: consultas 2 y 3.
-
-*Estado de las pruebas:* probé las versiones SQL de `records` en una réplica SQLite. Las versiones PostgreSQL sobre `events` **no las ejecuté**. Reemplaza estas tres consultas por las que realmente trabajaste en tu práctica integrada si son otras.
