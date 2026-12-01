@@ -6,7 +6,6 @@ Villa Vargas, J. M., y Hurtado Avilés, G. (2026). *A browser-based seismic data
 
 Archivo de código y datos (referencia aparte): https://doi.org/10.5281/zenodo.24361244
 
-> El manuscrito no tiene DOI propio, el DOI es del archivo de código y datos. Si prefieres el enlace del repositorio original que pide el PDF, cámbialo (ahí el enlace era del R3).
 
 ## Resumen
 
