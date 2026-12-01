@@ -1,6 +1,6 @@
 # Artículo y mejoras
 
-## Referencia (APA 7)
+## Referencia
 
 Villa Vargas, J. M., y Hurtado Avilés, G. (2026). *A browser-based seismic data observatory for detecting and comparing earthquake sequences across North American catalogues* [Manuscrito R4]. GitHub. https://github.com/hacmoni2/Seismic_Data_Geosciences/blob/main/paper/manuscript/out/Seismic_CG_manuscript_R4.pdf
 
@@ -26,7 +26,3 @@ Archivo de código y datos (referencia aparte): https://doi.org/10.5281/zenodo.2
 - **Qué cambiaría:** generar en la base una tabla `event_match` con una reunión por tolerancias de tiempo y distancia entre el SSN y ComCat, y usarla para marcar los pares candidatos.
 - **Cómo comprobar que funciona:** comparar la tabla contra los 889 pares candidatos del artículo, midiendo cuántos recupera y cuántos pares nuevos propone para revisar. Variar las tolerancias y reportar el efecto.
 
-## Presentación y aportaciones
-
-- Presentación: `docs/presentacion.pdf` (exporta la presentación y colócala aquí).
-- Aportaciones por integrante: ver tabla en el README principal.
